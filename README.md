@@ -1,4 +1,4 @@
-# 📘 README – E-Commerce Relational Database
+# 📘 E-Commerce Relational Database
 ## 📦 Overview
 
 This project implements a relational database schema for an E-commerce Store.
